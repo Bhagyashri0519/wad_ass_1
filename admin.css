@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: #343a40;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.sidebar h3 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.sidebar a:hover {
+    background-color: gray;
+    border-radius: 5px;
+}
+
+/* Main Content */
+.main-content {
+    padding: 0;
+}
+
+/* Cards */
+.card {
+    border-radius: 10px;
+    margin-top: 20px;
+    border: none;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+
+    .sidebar {
+        min-height: auto;
+        text-align: center;
+    }
+
+    .sidebar a {
+        padding: 8px;
+    }
+
+    .card {
+        margin-bottom: 15px;
+    }
+}
